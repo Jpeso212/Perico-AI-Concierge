@@ -8,12 +8,10 @@ Guests can hold hands with the dolphin, learn how to cue it, watch it leap over 
 
 ## Pricing
 
-- Adult, ages 13+: US$155 per person
-- Child, ages 0–12: US$120 per person
-- Promotional prices may start at:
-  - Adults: US$139.50
-  - Children: US$108
-- Promotional pricing is subject to availability.
+- Adult, age 13+: US$159 per person
+- Child, ages 4–12: US$140 per person (minimum height 1 metre and intermediate swimming ability required)
+- Do not quote a rate for children younger than 4 without individual confirmation.
+- The supplier's direct-booking discounts do not apply to Perico Ripiao Tours.
 
 ## Duration
 
@@ -40,6 +38,7 @@ Dominican Republic
 
 ## Experience Includes
 
+- Hotel transportation (Perico Ripiao Tours package; confirm pickup details)
 - Holding hands with a dolphin
 - Learning how to cue the dolphin
 - Watching the dolphin leap over participants
@@ -73,16 +72,7 @@ Dominican Republic
 
 ## Transportation
 
-Transportation and hotel pickup are not included in the official program price unless separately confirmed by Perico Ripiao Tours.
-
-Do not automatically apply a transportation surcharge.
-
-Before quoting transportation, confirm:
-
-- Hotel name
-- Pickup zone
-- Whether transportation is available
-- Perico Ripiao Tours transportation price, if applicable
+Perico Ripiao Tours includes hotel transportation in the approved retail rate for this program. Confirm the exact hotel, pickup zone, pickup time and availability separately before booking. Do not add an automatic surcharge or promise unverified hotel coverage.
 
 ## Important Booking Information
 
@@ -90,20 +80,27 @@ Before quoting transportation, confirm:
 - Confirm all children's ages and heights.
 - Confirm that every participant can swim.
 - Confirm the date and preferred schedule.
-- Confirm hotel pickup requirements.
-- Promotional rates should never be promised unless available for the selected date.
+- Confirm the hotel pickup details.
+- Do not quote the supplier's direct-booking promotions.
 - Do not guarantee a specific dolphin or animal behavior.
 - Follow all operator safety instructions.
 
 ## AI Booking Rules
 
-- Quote US$155 per adult.
-- Quote US$120 per child.
+- Website listing and Bókun booking setup are pending; do not guarantee availability or accept instant online bookings until verified.
+- Quote US$159 per adult.
+- Quote US$140 per child ages 4–12, subject to eligibility.
 - Ask for children's ages and heights.
 - Confirm swimming ability.
 - Confirm the date and preferred session.
-- Confirm the hotel and pickup zone.
-- Do not apply a transportation surcharge unless Perico Ripiao Tours confirms one.
+- Confirm the hotel, pickup zone and pickup time.
+- Transportation is included; confirm the exact pickup details before booking.
 - Explain that this program includes swimming with one dolphin and advanced activities such as the belly ride.
 - If the guest wants to interact with dolphins without swimming requirements, offer Funtastic.
 - If the guest wants an experience with two dolphins, offer Royal Excellence.
+
+## Source and status
+
+- Official program: https://www.dolphinexplorer.com/habitats/dolphin-explorer-downtown/explorer
+- Perico retail rates and included hotel transportation approved by Jose on 2026-12-25.
+- No supplier-direct promotions. Do not publish or accept automated bookings until appropriate Bókun links, rates and inventory are verified.
